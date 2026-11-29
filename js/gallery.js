@@ -1,4 +1,4 @@
-(() => {
+(async () => {
   const grids = [...document.querySelectorAll('.photo-grid[data-image-folder]')];
   if (!grids.length) return;
 
