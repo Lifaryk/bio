@@ -19,8 +19,8 @@
       <div class="lightbox-bar">
         <span class="lightbox-caption"></span>
         <div class="lightbox-controls">
-          <button type="button" class="lb-prev" aria-label="Previous image">&lt;-</button>
-          <button type="button" class="lb-next" aria-label="Next image">-&gt;</button>
+          <button type="button" class="lb-prev" aria-label="Previous image">&lt;</button>
+          <button type="button" class="lb-next" aria-label="Next image">&gt;</button>
           <button type="button" class="lb-close" aria-label="Close">[x]</button>
         </div>
       </div>
